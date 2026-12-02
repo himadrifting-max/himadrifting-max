@@ -13,7 +13,7 @@ Currently in my 1st Year, learning how to code and do statistics.
   
 My favourite thing is to explore new stuff and build more things
 
-**Fun Fact about me:**
+**Fun Facts about me:**
 + I own a cat.
 + I like mountains.
 + I play a lot of JRPGs and story games (My favourite game is Like a Dragon).
