@@ -102,31 +102,31 @@
           fill="#514F42"/>
     
             <rect x="22.000" y="112"
-                  width="473.876"
+                  width="446.909"
                   height="16"
                   fill="#777568"
                   clip-path="url(#bar-clip)"/>
             
-            <rect x="495.876" y="112"
-                  width="32.877"
+            <rect x="468.909" y="112"
+                  width="36.351"
                   height="16"
                   fill="#B98275"
                   clip-path="url(#bar-clip)"/>
             
-            <rect x="528.753" y="112"
-                  width="21.315"
+            <rect x="505.261" y="112"
+                  width="35.167"
                   height="16"
                   fill="#B8A16C"
                   clip-path="url(#bar-clip)"/>
             
-            <rect x="550.068" y="112"
-                  width="18.433"
+            <rect x="540.427" y="112"
+                  width="25.794"
                   height="16"
                   fill="#E4D38D"
                   clip-path="url(#bar-clip)"/>
             
-            <rect x="568.501" y="112"
-                  width="9.499"
+            <rect x="566.222" y="112"
+                  width="11.778"
                   height="16"
                   fill="#F0E8C9"
                   clip-path="url(#bar-clip)"/>
@@ -140,7 +140,7 @@
               font-family="monospace"
               font-size="11">
 
-          Jupyter Notebook 85.23%
+          Jupyter Notebook 80.38%
 
         </text>
         
@@ -153,7 +153,7 @@
               font-family="monospace"
               font-size="11">
 
-          Python 5.91%
+          JavaScript 6.54%
 
         </text>
         
@@ -166,7 +166,7 @@
               font-family="monospace"
               font-size="11">
 
-          JavaScript 3.83%
+          Python 6.32%
 
         </text>
         
@@ -179,7 +179,7 @@
               font-family="monospace"
               font-size="11">
 
-          CSS 3.32%
+          CSS 4.64%
 
         </text>
         
@@ -192,7 +192,7 @@
               font-family="monospace"
               font-size="11">
 
-          HTML 1.71%
+          HTML 2.12%
 
         </text>
         
