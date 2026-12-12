@@ -27,7 +27,11 @@ My favourite thing is to explore new stuff and build more things
 
 
 
+North is up, South is down, West is left, and East is right- reaching out through the southeast, northeast, northwest, and southwest.
 
+May you rise higher with every step, and may wealth flow to you from every direction. Wherever you go, may your home prosper; may every moment bring you joy, and may a thousand blessings bring you good fortune. May all your wishes come true and everything unfold smoothly. Because hard work always pays off, may your future shine bright and be successful. 
+
+Now, aren't you going to show a little appreciation? huh?
 
 
 
